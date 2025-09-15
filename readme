@@ -1,0 +1,26 @@
+Asian Kitchen’s Menu
+
+Bu proje, Kodluyoruz Frontend Web Development Patikası kapsamında verilen JavaScript ödevidir.
+
+📌 Proje Açıklaması
+	•	JavaScript kullanarak bir restoran menüsü sayfası hazırlandı.
+	•	Menü elemanları bir dizi (array) içindeki objeler olarak tanımlandı.
+	•	Menüdeki bilgiler (başlık, kategori, fiyat, açıklama, görsel) JavaScript ile HTML’e eklendi.
+	•	Menüye ait kategori butonları yine JS ile oluşturuldu ve filtreleme yapıldı.
+	•	Kullanıcı butonlara tıklayarak sadece seçilen kategoriye ait yemekleri görebiliyor.
+	•	Tüm menüyü görmek için “All” butonu kullanılabiliyor.
+
+🛠️ Kullanılan Teknolojiler
+	•	HTML
+	•	CSS
+	•	JavaScript (map, filter, reduce metodları)
+	•	Bootstrap (buton ve sayfa düzeni için)
+
+🎯 Öğrendiklerim
+	•	DOM üzerinden HTML’e nasıl eleman ekleneceğini,
+	•	map, filter, reduce metodlarının gerçek projelerde nasıl kullanılabileceğini,
+	•	Butonlara eventListener ekleyerek filtreleme yapmayı,
+	•	JS ile dinamik içerik oluşturmayı öğrendim.
+
+    Hzırlayan :
+    Hanife Alay
